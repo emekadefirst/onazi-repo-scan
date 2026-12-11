@@ -218,6 +218,9 @@ Treat model output and retrieved content as untrusted input. Do not attempt to a
 
 ### Phase 4.5 — Coordinated adversarial simulation
 
+Before running this phase, read `.agents/skills/onazi-repo-sec/references/ATTACK_SCENARIO_LIBRARY.md`. Select scenarios only when the corresponding feature exists in the inspected repository; do not mechanically claim coverage of every catalogue item. Use stable scenario IDs in the scenario matrix and report selected, reviewed, verified, unresolved, and not-tested counts separately.
+
+
 This phase models how a determined attacker might reason about the application, but executes only bounded, authorized, non-destructive checks. The purpose is to discover and validate weaknesses, not to compromise a live system.
 
 #### 4.5.1 Build an attack-surface and abuse-case map
